@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowboard — Kanban</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <div class="eyebrow">WORKSPACE</div>
+    <h1>Flowboard</h1>
+  </div>
+
+  <div class="board" id="board">
+
+    <div class="column" data-status="todo">
+      <div class="column-head">
+        <div class="column-title"><span class="dot"></span>To Do</div>
+        <span class="count" id="count-todo">0</span>
+      </div>
+      <div class="card-list" id="todo"></div>
+      <div class="add-row">
+        <button class="add-toggle" data-target="todo">+ Add task</button>
+        <div class="add-form" id="form-todo">
+          <textarea placeholder="Task title..."></textarea>
+          <div class="add-form-actions">
+            <button class="add-confirm">Add</button>
+            <button class="add-cancel">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="column" data-status="progress">
+      <div class="column-head">
+        <div class="column-title"><span class="dot"></span>In Progress</div>
+        <span class="count" id="count-progress">0</span>
+      </div>
+      <div class="card-list" id="progress"></div>
+      <div class="add-row">
+        <button class="add-toggle" data-target="progress">+ Add task</button>
+        <div class="add-form" id="form-progress">
+          <textarea placeholder="Task title..."></textarea>
+          <div class="add-form-actions">
+            <button class="add-confirm">Add</button>
+            <button class="add-cancel">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="column" data-status="done">
+      <div class="column-head">
+        <div class="column-title"><span class="dot"></span>Done</div>
+        <span class="count" id="count-done">0</span>
+      </div>
+      <div class="card-list" id="done"></div>
+      <div class="add-row">
+        <button class="add-toggle" data-target="done">+ Add task</button>
+        <div class="add-form" id="form-done">
+          <textarea placeholder="Task title..."></textarea>
+          <div class="add-form-actions">
+            <button class="add-confirm">Add</button>
+            <button class="add-cancel">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
